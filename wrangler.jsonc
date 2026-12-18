@@ -1,0 +1,7 @@
+
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "whatsapp-mcp-bridge",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-18"
+}
